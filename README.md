@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey, I'm Carol-Fleming-650 📝
 
-<!--
-**Carol-Fleming-650/Carol-Fleming-650** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · Diving into Scala
 
-Here are some ideas to get you started:
+> Yo! Indie hacker • philosophy • native Estonian, fluent English 🧠 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🔭 Currently building a data pipeline
+- 🗣️ Conversational Russian
+- 🌱 Learning Turkish and Swedish
+
+### Languages
+
+- Learning Malay & Finnish
+
+### Toolbox
+
+- `TypeScript, React & Node.js`
+- `Kotlin & Android`
+- `C & Linux`
+- `Swift & iOS`
+- `R`
+- `Haskell`
+- `TypeScript & Node.js`
+
+_Always happy to talk shop._
